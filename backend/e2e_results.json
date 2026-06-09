@@ -1,0 +1,173 @@
+{
+  "total": 33,
+  "passed": 32,
+  "pct": 96,
+  "label": "PRODUCTION READY",
+  "results": [
+    {
+      "step": "Register new user",
+      "passed": true,
+      "detail": "status=201"
+    },
+    {
+      "step": "Got access token",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "step": "GET /auth/me (200)",
+      "passed": true,
+      "detail": "e2e_1780805327@test.com"
+    },
+    {
+      "step": "POST /workspaces (201)",
+      "passed": true,
+      "detail": "status=201 "
+    },
+    {
+      "step": "GET /workspaces (200)",
+      "passed": true,
+      "detail": "count=1"
+    },
+    {
+      "step": "POST /workspaces/{id}/projects (201)",
+      "passed": true,
+      "detail": "status=201"
+    },
+    {
+      "step": "GET /projects (200)",
+      "passed": true,
+      "detail": "status=200"
+    },
+    {
+      "step": "GET /stats (200)",
+      "passed": true,
+      "detail": "{\"totalProjects\": 1, \"totalWorkspaces\": 1, \"totalReports\": 0, \"totalAgentRuns\": 0, \"totalDatasets\": 0}"
+    },
+    {
+      "step": "POST /projects/{id}/datasets (201)",
+      "passed": true,
+      "detail": "status=201 "
+    },
+    {
+      "step": "GET /projects/{id}/datasets (200)",
+      "passed": true,
+      "detail": "count=1"
+    },
+    {
+      "step": "POST /projects/{id}/documents (201)",
+      "passed": true,
+      "detail": "status=201 "
+    },
+    {
+      "step": "GET /projects/{id}/documents (200)",
+      "passed": true,
+      "detail": "status=200"
+    },
+    {
+      "step": "POST /projects/{id}/agent-runs (201)",
+      "passed": true,
+      "detail": "status=201"
+    },
+    {
+      "step": "GET /agent-runs/{id} (200)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "step": "Agent run has status",
+      "passed": true,
+      "detail": "status=running"
+    },
+    {
+      "step": "GET /agent-runs/{id}/debug (200)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "step": "Planner output in state",
+      "passed": false,
+      "detail": ""
+    },
+    {
+      "step": "Events recorded",
+      "passed": true,
+      "detail": "count=10"
+    },
+    {
+      "step": "GET /agent-runs/{id}/logs (200)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "step": "GET project agent-runs list (200)",
+      "passed": true,
+      "detail": "total=1"
+    },
+    {
+      "step": "GET /memories (200)",
+      "passed": true,
+      "detail": "total=0"
+    },
+    {
+      "step": "GET /memories/stats (200)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "step": "GET /projects/{id}/knowledge (200)",
+      "passed": true,
+      "detail": "status=200"
+    },
+    {
+      "step": "GET /reports (200)",
+      "passed": true,
+      "detail": "total=0"
+    },
+    {
+      "step": "GET /insights (200)",
+      "passed": true,
+      "detail": "total=0"
+    },
+    {
+      "step": "GET /recommendations (200)",
+      "passed": true,
+      "detail": "total=0"
+    },
+    {
+      "step": "GET /risks (200)",
+      "passed": true,
+      "detail": "total=0"
+    },
+    {
+      "step": "GET /analytics (200)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "step": "GET /activity (200)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "step": "GET /projects/{id}/reports (200)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "step": "GET /projects/{id}/models (200)",
+      "passed": true,
+      "detail": "status=200"
+    },
+    {
+      "step": "GET /evaluations (200)",
+      "passed": true,
+      "detail": "total=0"
+    },
+    {
+      "step": "GET /analytics/quality (200)",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

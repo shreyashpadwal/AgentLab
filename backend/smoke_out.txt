@@ -1,0 +1,78 @@
+﻿python : C:\Users\Yash\anaconda3\Lib\site-packages\fpdf\__init__.py:41: UserWarning: You have both PyFPDF & fpdf2 
+installed. Both packages cannot be installed at the same time as they share the same module namespace. To only keep 
+fpdf2, run: pip uninstall --yes pypdf && pip install --upgrade fpdf2
+At line:1 char:1
++ python smoke_test.py 2>&1 | Out-File -FilePath smoke_out.txt -Encodin ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Yash\a...--upgrade fpdf2:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+Test CSV: C:\Users\Yash\AppData\Local\Temp\tmp56sif8j9.csv  (200 rows)
+
+=== PROFILING ===
+[ProfilingService] Loaded 200 rows ╫ 6 cols from C:\Users\Yash\AppData\Local\Temp\tmp56sif8j9.csv
+[ProfilingService] Saved correlation_heatmap.png (3 features)
+[ProfilingService] Saved class_distribution.png (target=Churn)
+  status  : completed
+  rows    : 200
+  grade   : A+
+  charts  : ['correlation_heatmap.png', 'missing_values.png', 'class_distribution.png']
+
+=== CODE EXECUTOR ===
+[CodeExecutor] 12:08:44  === Code Executor Agent Started ===
+[CodeExecutor] 12:08:44  Run ID      : smoke-test-001
+[CodeExecutor] 12:08:44  Dataset     : C:\Users\Yash\AppData\Local\Temp\tmp56sif8j9.csv
+[CodeExecutor] 12:08:44  Target Col  : Churn
+[CodeExecutor] 12:08:44  Task Type   : classification
+[CodeExecutor] 12:08:44  Loading dataset...
+[CodeExecutor] 12:08:44  Loaded 200 rows ╫ 6 columns in 0.00s
+[CodeExecutor] 12:08:44  Preparing features and target...
+[CodeExecutor] 12:08:44  Target encoded: ['No', 'Yes']
+[CodeExecutor] 12:08:44  Numeric features : 3, Categorical: 2
+[CodeExecutor] 12:08:44  Train rows: 160  |  Test rows: 40
+[CodeExecutor] 12:08:44  Models to train: ['LogisticRegression', 'DecisionTree', 'NaiveBayes']
+[CodeExecutor] 12:08:44  Training LogisticRegression...
+[CodeExecutor] 12:08:44    LogisticRegression: Acc=0.6750 F1=0.5440 AUC=0.4986 [0.0s]
+[CodeExecutor] 12:08:44  Training DecisionTree...
+[CodeExecutor] 12:08:44    DecisionTree: Acc=0.5500 F1=0.5620 AUC=0.4915 [0.0s]
+[CodeExecutor] 12:08:44  Training NaiveBayes...
+[CodeExecutor] 12:08:44    NaiveBayes: Acc=0.5500 F1=0.5050 AUC=0.4103 [0.0s]
+[CodeExecutor] 12:08:44  Best model: LogisticRegression (primary metric = 0.4986)
+[CodeExecutor] 12:08:44  Generating predictions.csv...
+[CodeExecutor] 12:08:44  Saved predictions.csv (40 rows)
+[CodeExecutor] 12:08:44  Saving model.pkl...
+[CodeExecutor] 12:08:44  Saved feature_importance.csv (via coefficients)
+Traceback (most recent call last):
+[CodeExecutor] 12:08:44  Generating charts...
+[CodeExecutor] 12:08:44  Saved confusion_matrix.png
+[CodeExecutor] 12:08:44  Saved roc_curve.png (AUC=0.4986)
+[CodeExecutor] 12:08:44  === Execution Complete ===
+  status    : completed
+  best      : LogisticRegression
+  File "C:\Users\Yash\OneDrive\Desktop\Autonomus Data Science Team\backend\smoke_test.py", line 92, in <module>
+    print("\n\u2705 SMOKE TEST PASSED")
+  File "C:\Users\Yash\anaconda3\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+  metrics   : {'accuracy': 0.675, 'precision': 0.4556, 'recall': 0.675, 'f1_score': 0.544, 'roc_auc': 0.4986}
+  artifacts : ['predictions.csv', 'model.pkl', 'feature_importance.csv', 'confusion_matrix.png', 'roc_curve.png', 'metrics.json', 'execution.log']
+
+=== REPORT WRITER ===
+[ReportService] PDF saved: C:\Users\Yash\OneDrive\Desktop\Autonomus Data Science Team\backend\uploads\artifacts\smoke-test-001\final_report.pdf (5,342 bytes)
+  PDF path : C:\Users\Yash\OneDrive\Desktop\Autonomus Data Science Team\backend\uploads\artifacts\smoke-test-001\final_report.pdf
+  PDF size : 5,342 bytes
+
+=== ARTIFACTS ===
+  class_distribution.png                         38,489 bytes
+  confusion_matrix.png                           19,460 bytes
+  correlation_heatmap.png                        33,870 bytes
+  execution.log                                   1,276 bytes
+  feature_importance.csv                            394 bytes
+  final_report.pdf                                5,342 bytes
+  metrics.json                                    1,386 bytes
+  missing_values.png                             19,599 bytes
+  model.pkl                                       3,166 bytes
+  predictions.csv                                 1,995 bytes
+  roc_curve.png                                  33,464 bytes
